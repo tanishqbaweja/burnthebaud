@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #080b0f;
+  --panel: #0f141c;
+  --line: #1f2a38;
+  --phosphor: #38f29c;
+  --amber: #ffb020;
+  --cyan: #38bdf8;
+  --danger: #fb7185;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #e6edf3;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+input[type="range"] {
+  accent-color: var(--phosphor);
+}
